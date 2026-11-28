@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+data/
+*.pt
+.DS_Store

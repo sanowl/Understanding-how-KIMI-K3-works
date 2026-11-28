@@ -1,0 +1,8 @@
+[package]
+name = "k3-infer"
+version = "0.1.0"
+edition = "2021"
+description = "Dependency-free CPU inference for K3-mini, a toy re-implementation of the Kimi K3 architecture"
+publish = false
+
+[dependencies]
